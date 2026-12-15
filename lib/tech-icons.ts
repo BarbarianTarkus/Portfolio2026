@@ -6,9 +6,10 @@
  * releases and come from 12.0.0. The NativeAOT, Direct2D, DirectComposition,
  * LRCLIB, Glance, cpal, Symphonia, signalsmith-stretch, MSIX and Psychoscript
  * marks have no Simple Icons entry and come from Fluent UI System Icons (MIT,
- * Copyright (c) Microsoft Corporation). The Rune mark is its site favicon, the
- * yt-dlp mark comes from the project's banner SVG, and the OkHttp mark was
- * traced from the logo on okhttp.org. The static export makes no third-party
+ * Copyright (c) Microsoft Corporation). The Rune mark is derived from the
+ * opencode-rune desktop app icon, the yt-dlp mark comes from the project's
+ * banner SVG, and the OkHttp mark was traced from the logo on okhttp.org. The
+ * static export makes no third-party
  * image requests. The names and logos remain trademarks of their respective
  * owners; they identify the stacks each project actually uses.
  *
@@ -417,9 +418,9 @@ const ICONS = {
   },
   rune: {
     name: "Rune",
-    color: "#54B3FD",
+    color: "#FF7A32",
     path:
-      "M4.5 1.5h6v1.5h-6Z M4.5 3h7.5v1.5h-7.5Z M4.5 4.5h9v1.5h-9Z M4.5 6h4.5v1.5h-4.5Z M10.5 6h4.5v1.5h-4.5Z M4.5 7.5h4.5v1.5h-4.5Z M12 7.5h4.5v1.5h-4.5Z M4.5 9h4.5v1.5h-4.5Z M12 9h4.5v1.5h-4.5Z M4.5 10.5h4.5v1.5h-4.5Z M10.5 10.5h4.5v1.5h-4.5Z M4.5 12h9v1.5h-9Z M4.5 13.5h7.5v1.5h-7.5Z M4.5 15h9v1.5h-9Z M4.5 16.5h4.5v1.5h-4.5Z M10.5 16.5h4.5v1.5h-4.5Z M4.5 18h4.5v1.5h-4.5Z M12 18h4.5v1.5h-4.5Z M4.5 19.5h4.5v1.5h-4.5Z M13.5 19.5h4.5v1.5h-4.5Z M4.5 21h4.5v1.5h-4.5Z M15 21h4.5v1.5h-4.5Z",
+      "M3.7 1 H20.3 A1 1 0 0 1 21.3 2 V22 A1 1 0 0 1 20.3 23 H3.7 A1 1 0 0 1 2.7 22 V2 A1 1 0 0 1 3.7 1 Z M7.35 6.15 V17.85 A0.5 0.5 0 0 0 7.85 18.35 H16.15 A0.5 0.5 0 0 0 16.65 17.85 V6.15 A0.5 0.5 0 0 0 16.15 5.65 H7.85 A0.5 0.5 0 0 0 7.35 6.15 Z",
   },
   cpal: {
     name: "cpal",
