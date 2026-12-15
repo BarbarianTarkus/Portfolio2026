@@ -47,6 +47,19 @@ const TECH_LINKS: Record<string, string> = {
   "C#": "https://learn.microsoft.com/dotnet/csharp/",
   "Meta Quest": "https://www.meta.com/quest/",
   OpenXR: "https://www.khronos.org/openxr/",
+  Kotlin: "https://kotlinlang.org/",
+  Android: "https://www.android.com/",
+  "Jetpack Compose": "https://developer.android.com/compose",
+  "Material 3": "https://m3.material.io/",
+  OkHttp: "https://square.github.io/okhttp/",
+  Glance: "https://developer.android.com/glance",
+  Rune: "https://github.com/anomalyco/rune",
+  cpal: "https://github.com/RustAudio/cpal",
+  Symphonia: "https://github.com/pdeljanov/Symphonia",
+  "signalsmith-stretch":
+    "https://github.com/Signalsmith-Audio/signalsmith-stretch",
+  "yt-dlp": "https://github.com/yt-dlp/yt-dlp",
+  MSIX: "https://learn.microsoft.com/windows/msix/",
 
   // Work history and homelab stacks.
   jQuery: "https://jquery.com/",

@@ -30,6 +30,19 @@ const TAG_MONOGRAMS: Record<string, string> = {
   "Claude Code": "CC",
   "Gemini CLI": "GC",
   "Gentle Shell": "GS",
+  "Kotlin": "KT",
+  "Android": "AND",
+  "Jetpack Compose": "JC",
+  "Material 3": "M3",
+  "OkHttp": "OK",
+  "Glance": "GL",
+  "Rune": "Rune",
+  "cpal": "cpal",
+  "Symphonia": "Sym",
+  "signalsmith-stretch": "SMS",
+  "yt-dlp": "YTD",
+  "MSIX": "MSIX",
+  "Psychoscript": "PSY",
 };
 
 function GlyphContent({ tag }: { tag: string }) {
