@@ -6,10 +6,10 @@
  * releases and come from 12.0.0. The NativeAOT, Direct2D, DirectComposition,
  * LRCLIB, Glance, cpal, Symphonia, signalsmith-stretch, MSIX and Psychoscript
  * marks have no Simple Icons entry and come from Fluent UI System Icons (MIT,
- * Copyright (c) Microsoft Corporation). The Rune mark is derived from the
- * opencode-rune desktop app icon, the yt-dlp mark comes from the project's
- * banner SVG, and the OkHttp mark was traced from the logo on okhttp.org. The
- * static export makes no third-party
+ * Copyright (c) Microsoft Corporation). The Rune mark is the Anomaly GitHub
+ * avatar, the yt-dlp mark comes from the project's banner SVG, and the OkHttp
+ * mark was traced from the logo on okhttp.org. The static export makes no
+ * third-party
  * image requests. The names and logos remain trademarks of their respective
  * owners; they identify the stacks each project actually uses.
  *
@@ -418,9 +418,9 @@ const ICONS = {
   },
   rune: {
     name: "Rune",
-    color: "#FF7A32",
+    color: "#F2F4F8",
     path:
-      "M3.7 1 H20.3 A1 1 0 0 1 21.3 2 V22 A1 1 0 0 1 20.3 23 H3.7 A1 1 0 0 1 2.7 22 V2 A1 1 0 0 1 3.7 1 Z M7.35 6.15 V17.85 A0.5 0.5 0 0 0 7.85 18.35 H16.15 A0.5 0.5 0 0 0 16.65 17.85 V6.15 A0.5 0.5 0 0 0 16.15 5.65 H7.85 A0.5 0.5 0 0 0 7.35 6.15 Z",
+      "M17.447 4.417 L17.233 5.058 L16.165 6.126 L16.165 6.553 L15.311 7.194 L14.883 8.262 L14.243 8.689 L14.243 9.117 L13.602 9.544 L13.602 9.971 L12.32 11.252 L12.32 11.68 L15.738 11.252 L15.738 10.612 L15.951 10.612 L15.951 9.971 L16.165 9.971 L16.165 9.33 L16.379 9.33 L16.379 8.476 L16.592 8.476 L16.592 7.621 L16.806 7.621 L17.233 5.485 L17.447 5.485 L17.447 4.845 L17.66 4.845 L17.66 4.417Z M17.874 1 L18.942 1 L19.369 1.641 L19.796 1.641 L20.01 2.922 L19.796 2.922 L19.155 6.126 L18.942 6.126 L18.942 6.767 L18.728 6.767 L18.728 7.408 L18.515 7.408 L18.515 8.049 L18.301 8.049 L18.301 8.689 L18.087 8.689 L18.087 9.544 L17.874 9.544 L17.447 10.825 L19.796 10.612 L19.796 10.398 L21.718 10.398 L21.932 11.466 L21.505 11.893 L17.019 12.32 L16.806 13.388 L16.379 13.816 L16.165 15.311 L15.951 15.311 L15.524 17.019 L15.311 17.019 L15.311 17.66 L14.456 18.515 L13.816 18.515 L13.602 14.456 L13.388 14.456 L13.388 14.029 L10.184 14.456 L9.544 15.097 L9.544 15.524 L9.117 15.738 L9.117 16.165 L8.476 16.592 L8.476 17.019 L7.835 17.447 L7.408 18.515 L6.767 18.942 L6.34 20.01 L5.699 20.437 L5.272 21.505 L4.631 21.932 L4.204 23 L3.99 23 L3.777 22.786 L3.777 21.291 L4.417 20.65 L5.058 18.942 L5.485 18.728 L5.699 17.874 L6.553 17.019 L6.553 16.592 L7.194 15.951 L7.194 15.524 L7.621 15.311 L7.621 14.883 L2.068 15.738 L2.068 14.67 L2.495 14.243 L2.922 14.243 L3.35 13.816 L3.99 13.816 L3.99 13.602 L4.631 13.602 L4.631 13.388 L5.485 13.388 L5.485 13.175 L6.34 13.175 L6.34 12.961 L9.544 12.32 L9.757 11.68 L10.825 10.612 L10.825 10.184 L11.252 9.971 L11.252 9.544 L11.68 9.33 L11.68 8.903 L12.961 7.621 L13.388 6.553 L14.029 6.126 L14.029 5.699 L14.67 5.272 L14.67 4.845 L15.311 4.417 L15.311 3.99 L16.165 3.35 L16.165 2.922 L17.233 2.068 L17.233 1.641Z M13.816 12.748 L13.816 13.175 L14.456 13.388 L14.456 14.883 L14.67 14.883 L15.311 12.748Z M19.155 13.816 L20.223 14.243 L20.223 15.097 L19.369 15.951 L18.301 15.524 L18.301 14.883Z",
   },
   cpal: {
     name: "cpal",
